@@ -1,7 +1,11 @@
 # 1.숫자야구를 활용한 간단한 게임
 ## 1.2코드 분석
+### 1.2.1 baseballgame_1.py
 
-###
+### 랜덤으로 정답 생성
+### answer = random.sample(range(1,10),4)
+### print("정답은=", answer)
+
 
 while cntPlayer1 < 3 and cntPlayer2 < 3:                                   #player 둘 중 한명이 먼저 3점 이상을 내야한다
     strikecnt = 0
