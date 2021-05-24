@@ -1,3 +1,8 @@
+# 1.숫자야구를 활용한 간단한 게임
+## 1.2코드 분석
+
+###
+
 while cntPlayer1 < 3 and cntPlayer2 < 3:                                   #player 둘 중 한명이 먼저 3점 이상을 내야한다
     strikecnt = 0
     ballcnt = 0
@@ -54,4 +59,4 @@ while cntPlayer1 < 3 and cntPlayer2 < 3:                                   #play
     if cntPlayer1 == 3:                                                   #먼저 cntPlayer가 3이 되면 '승리하였습니다'라는 문구가 뜨고 게임이 종료 된다.
         print("player1이 승리하였습니다.")
     elif cntPlayer2 == 3:
-        print("player2가 승리하였습니다.")
+        print("player2가 승리하였습니다.")* 
